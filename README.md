@@ -1,3 +1,24 @@
+# RefindPlus by Abz79
+
+**RefindPlus fork by Abdallah Terro (Abz79) combining GOP graphics support with mouse, pointer, touch, trackpad, and older-UEFI firmware compatibility improvements.**
+
+## Key Features
+
+- RefindPlus GOP-enhanced graphics base
+- Improved mouse and pointer compatibility
+- Touch and trackpad support
+- Pointer flicker and hover improvements
+- Firmware-sensitive input and stall handling
+- ACPI shutdown compatibility work
+
+## Related Projects
+
+- [rEFInd-for-All](https://github.com/Abz79/rEFInd-for-All)
+- [RefindPlusUDK](https://github.com/Abz79/RefindPlusUDK)
+- [ABZ_Shutdown.efi](https://github.com/aterro/Abz_Shutdown)
+
+**Keywords:** RefindPlus Abz79, Abdallah Terro, aterro, GOP RefindPlus, UEFI mouse fix, EFI pointer fix, boot manager
+
 <div align="center">
 
 # RefindPlus
