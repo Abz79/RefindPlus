@@ -1,23 +1,35 @@
-# RefindPlus by Abz79
+# RefindPlus Mod by Abz79 (Abdallah Terro)
 
-**RefindPlus fork by Abdallah Terro (Abz79) combining GOP graphics support with mouse, pointer, touch, trackpad, and older-UEFI firmware compatibility improvements.**
+A modified GOP-enhanced RefindPlus boot manager with improved mouse, pointer, touch, trackpad, and older-UEFI firmware compatibility. Maintained by Abdallah Terro (Abz79 / aterro).
+
+## Project Overview
+
+This fork combines RefindPlus's GOP graphics support and boot-manager functionality with Abdallah Terro's compatibility improvements for older or noncompliant UEFI firmware.
 
 ## Key Features
 
-- RefindPlus GOP-enhanced graphics base
-- Improved mouse and pointer compatibility
-- Touch and trackpad support
-- Pointer flicker and hover improvements
-- Firmware-sensitive input and stall handling
-- ACPI shutdown compatibility work
+- Mouse and pointer compatibility improvements for older UEFI firmware
+- Touch and PS/2 trackpad support
+- Pointer flicker reduction and smoother hover/deselection behavior
+- Firmware-sensitive input polling and stall handling
+- RefindPlus GOP-enhanced graphics support
+- IA32 and x86-64 EFI builds
+- ACPI shutdown compatibility through the ABZ_Shutdown approach
 
-## Related Projects
+## Difference from rEFInd-for-All
 
+- **RefindPlus Mod** uses the GOP-enhanced RefindPlus codebase.
+- **[rEFInd-for-All](https://github.com/Abz79/rEFInd-for-All)** applies similar mouse and pointer concepts to original rEFInd.
+- **[ABZ_Shutdown.efi](https://github.com/aterro/Abz_Shutdown)** is a standalone ACPI S5 shutdown utility.
+
+## Downloads and Related Projects
+
+- [Latest RefindPlus release](https://github.com/Abz79/RefindPlus/releases/latest)
 - [rEFInd-for-All](https://github.com/Abz79/rEFInd-for-All)
 - [RefindPlusUDK](https://github.com/Abz79/RefindPlusUDK)
 - [ABZ_Shutdown.efi](https://github.com/aterro/Abz_Shutdown)
 
-**Keywords:** RefindPlus Abz79, Abdallah Terro, aterro, GOP RefindPlus, UEFI mouse fix, EFI pointer fix, boot manager
+**Search terms:** RefindPlus Abz79, Abdallah Terro RefindPlus, aterro RefindPlus, GOP-fixed RefindPlus, UEFI mouse fix, EFI pointer fix, older firmware, boot manager
 
 <div align="center">
 
